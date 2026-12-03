@@ -12,6 +12,7 @@ Proyek ini berisi **dua luaran** dari modul:
 ## Cara menjalankan
 
 ```bash
+git clone https://github.com/DemonVyyn/Tugas_Individual04_PPB.git
 cd praktikum_form_pertemuan7
 flutter pub get
 flutter run
